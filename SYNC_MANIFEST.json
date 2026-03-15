@@ -1,0 +1,67 @@
+{
+  "slug": "plugin-wallet-coinbase",
+  "packageName": "@phantasy/plugin-wallet-coinbase",
+  "displayName": "Wallet Coinbase",
+  "description": "Coinbase wallet provider plugin for Phantasy.",
+  "workspace": "business",
+  "extensionKind": "integration",
+  "category": "finance",
+  "tags": [
+    "wallet",
+    "coinbase",
+    "payments",
+    "finance"
+  ],
+  "permissions": [
+    "internet"
+  ],
+  "visibility": "public",
+  "repoUrl": "https://github.com/phantasy-bot/plugin-wallet-coinbase",
+  "sourceOfTruth": "standalone-repo",
+  "syncMode": "scaffold-package",
+  "phase": "scaffold-only",
+  "repoExists": true,
+  "npmPublished": false,
+  "phantasy": {
+    "displayName": "Wallet Coinbase",
+    "category": "finance",
+    "tags": [
+      "wallet",
+      "coinbase",
+      "payments",
+      "finance"
+    ],
+    "workspace": "business",
+    "extensionKind": "integration",
+    "permissions": [
+      "internet"
+    ],
+    "platforms": [
+      "node"
+    ],
+    "productionReady": false,
+    "adminSurface": {
+      "tabId": "wallet-coinbase",
+      "label": "Wallet Coinbase",
+      "section": "business",
+      "workspace": "business",
+      "kind": "generic",
+      "keywords": [
+        "wallet",
+        "coinbase",
+        "payments",
+        "finance"
+      ]
+    },
+    "configSchema": {
+      "type": "object",
+      "properties": {
+        "enabled": {
+          "type": "boolean",
+          "default": true
+        }
+      }
+    }
+  },
+  "exportedAt": "2026-03-15T15:23:37.121Z"
+}

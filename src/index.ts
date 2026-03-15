@@ -1,27 +1,42 @@
-import { BasePlugin, PluginManifest, PluginTool } from "@phantasy/core";
+import { BasePlugin, type PluginTool } from "@phantasy/agent/plugins";
 
-export class UwalletUcoinbasePlugin extends BasePlugin {
-  readonly name = "wallet-coinbase";
-  readonly version = "1.0.0";
+export class WalletCoinbasePlugin extends BasePlugin {
+  name = "wallet-coinbase";
+  version = "2.0.0";
+  description = "Coinbase wallet provider plugin for Phantasy.";
 
-  getManifest(): PluginManifest {
-    return {
-      name: this.name,
-      version: this.version,
-      description: "wallet-coinbase plugin for Phantasy",
-      author: "Phantasy",
-      license: "BUSL-1.1",
-      repository: "https://github.com/phantasy-bot/plugin-wallet-coinbase",
-    };
-  }
+  protected displayName = "Wallet Coinbase";
+  protected category = "finance";
+  protected tags = ["wallet","coinbase","payments","finance"];
+  protected permissions = ["internet"];
+  protected workspace = "business" as const;
+  protected extensionKind = "integration" as const;
+  protected adminSurface =   {
+    "tabId": "wallet-coinbase",
+    "label": "Wallet Coinbase",
+    "section": "business",
+    "workspace": "business",
+    "kind": "generic",
+    "keywords": [
+      "wallet",
+      "coinbase",
+      "payments",
+      "finance"
+    ]
+  } as const;
+  protected configSchema =   {
+    "type": "object",
+    "properties": {
+      "enabled": {
+        "type": "boolean",
+        "default": true
+      }
+    }
+  };
 
   getTools(): PluginTool[] {
     return [];
   }
-
-  async initialize(): Promise<void> {
-    console.log("[UwalletUcoinbasePlugin] Initialized");
-  }
 }
 
-export default UwalletUcoinbasePlugin;
+export default WalletCoinbasePlugin;

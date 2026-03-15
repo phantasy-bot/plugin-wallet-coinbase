@@ -1,0 +1,21 @@
+{
+  "name": "@phantasy/plugin-wallet-coinbase",
+  "version": "2.0.0",
+  "description": "Coinbase wallet provider plugin for Phantasy.",
+  "displayName": "Wallet Coinbase",
+  "workspace": "business",
+  "extensionKind": "integration",
+  "adminSurface": {
+    "tabId": "wallet-coinbase",
+    "label": "Wallet Coinbase",
+    "section": "business",
+    "workspace": "business",
+    "kind": "generic",
+    "keywords": [
+      "wallet",
+      "coinbase",
+      "payments",
+      "finance"
+    ]
+  }
+}
